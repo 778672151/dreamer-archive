@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="梦者档案">
+  <rect width="64" height="64" rx="14" fill="#f4efe4" />
+  <path d="M43 13a21 21 0 1 0 0 38 17 17 0 0 1 0-38z" fill="#3d4a78" />
+  <circle cx="47" cy="20" r="3.2" fill="#a95f3c" />
+  <circle cx="16" cy="46" r="1.6" fill="#a95f3c" opacity="0.7" />
+</svg>

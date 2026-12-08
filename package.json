@@ -1,0 +1,17 @@
+{
+  "name": "dreamer-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "梦者档案 · 你夜里是谁：解梦主题自我观察测评",
+  "scripts": {
+    "dev": "node scripts/serve.mjs --port 4173 --dir .",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs --port 4173 --dir dist",
+    "test": "node --test tests/scoring.test.mjs tests/content.test.mjs",
+    "smoke": "node tests/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+tests/screenshots/
+.backup-20261208/
+*.log
+.DS_Store
