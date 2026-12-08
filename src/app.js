@@ -131,9 +131,10 @@ function renderHome() {
         <p class="home-kicker">Dreamer Archive · 解梦主题测评</p>
         <h1>你夜里<br /><em>是谁</em></h1>
         <p class="home-lede hero-lede">
-          梦不像预言，更像一间夜里的编辑室：它挑材料、做剪辑、安排你出场。
-          这份测评不问「梦见蛇是什么意思」，只问三个更基础的问题——
-          你的梦怎么改材料、你梦里习惯站在哪儿、梦肯从白天借多少东西。
+          梦很少是在预告什么。它更像你睡着以后，大脑把白天剩下的材料重新摆了一遍：
+          哪些留下、哪些换掉、你在里面做什么，每个人都不太一样。
+          这份测评不猜「梦见蛇是什么意思」，只问三个更基础的问题——
+          你的梦怎么处理材料、你习惯站在哪个位置、梦会从白天借走多少东西。
         </p>
         <div class="hero-cta">
           <button class="btn btn-hero" type="button" data-action="start">
@@ -150,8 +151,8 @@ function renderHome() {
       </div>
 
       <p class="home-lede" style="margin-top:28px">
-        <strong>它不测吉凶，也不给你贴标签。</strong>
-        只把你已经有的模式说清楚，再交还给你。
+        <strong>它不猜吉凶，也不想给你一个固定标签。</strong>
+        更想把你已经有的模式讲清楚，再还给你自己判断。
       </p>
 
       <section class="home-section" aria-labelledby="home-sample-title">
@@ -163,7 +164,7 @@ function renderHome() {
             <canvas id="sample-canvas" role="img" aria-label="分享卡示例：摆渡人"></canvas>
           </div>
           <ul class="sample-side">
-            <li><b>类型名 + 一句话</b><span>不是贴标签，是把你已有的模式说清楚。</span></li>
+            <li><b>类型名 + 一句话</b><span>不急着下定义，只把你平时可能没注意到的习惯讲清楚。</span></li>
             <li><b>三条轴的位置</b><span>偏了多少、往哪边偏，一眼看完。</span></li>
             <li><b>四个标签</b><span>你的梦最常被说成的那几个词。</span></li>
             <li><b>给今晚的一个动作</b><span>一个能马上试的小实验。</span></li>
@@ -561,7 +562,7 @@ function renderResult() {
 
       <section class="block" aria-labelledby="facts-title">
         <p class="block-title" id="facts-title">长处与代价</p>
-        <h2>这套用法，给你什么，又拿走什么</h2>
+        <h2>它帮到你什么，又可能让你付出什么</h2>
         <div class="facts">
           <article class="fact"><h3>你可能擅长</h3><p>${d.skill}</p></article>
           <article class="fact"><h3>可能的代价</h3><p>${d.drain}</p></article>
@@ -584,12 +585,12 @@ function renderResult() {
           <article class="pair">
             <h3>合得来</h3>
             <strong>${d.match}</strong>
-            <p>${d.matchCode}。一个负责把情绪运走，一个负责把画面剪好——彼此不会催对方「说清楚」。</p>
+            <p>${d.matchCode}。${d.matchNote}</p>
           </article>
           <article class="pair clash">
             <h3>会互相耗</h3>
             <strong>${d.clash}</strong>
-            <p>${d.clashCode}。不是谁对谁错，是两种夜里工作的方式，很难替对方收尾。</p>
+            <p>${d.clashCode}。${d.clashNote}</p>
           </article>
         </div>
       </section>
@@ -599,7 +600,7 @@ function renderResult() {
         <h2>同一件事，你会怎么说</h2>
         <div class="quotes">
           <article class="quote-card"><h3>当朋友问「昨晚梦见啥了」</h3><p>${d.translation}</p></article>
-          <article class="quote-card note"><h3>页面留言</h3><p>${d.comment}</p></article>
+          <article class="quote-card note"><h3>关于这一型</h3><p>${d.comment}</p></article>
         </div>
       </section>
 
@@ -616,12 +617,12 @@ function renderResult() {
       </section>
 
       <section class="result-end" aria-labelledby="read-title">
-        <h2 id="read-title">这份结果是什么，不是什么</h2>
+        <h2 id="read-title">这份结果能做什么，不能做什么</h2>
         <p class="disclaimer">
-          <strong>是</strong>：一份把你「梦怎么工作」说清楚的描述；三条轴各 12 道五级评定，四个指标各 5 道频率题（每个指标 1 道反向计分）。
+          <strong>它能做</strong>：把你「梦怎么工作」讲清楚；三条轴各 12 道五级评定，四个指标各 5 道频率题（每个指标 1 道反向计分）。
         </p>
         <p class="disclaimer">
-          <strong>不是</strong>：诊断、预测、吉凶判断，也不是对某个具体梦的解释。
+          <strong>它不能做</strong>：诊断、预测、吉凶判断，也解释不了某个具体的梦。
           梦的回忆受睡眠、压力、近期事件影响；同一个人隔几周再测，类型变化并不奇怪。
           如果你最近被梦或睡眠困扰到影响白天，找专业人士聊聊，比任何测评都合适。
         </p>

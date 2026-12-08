@@ -154,7 +154,7 @@ test('八套主结果齐全：组合、字段、搭子对称', () => {
     for (const symbol of data.symbols) assert.ok(symbol.name && symbol.reading);
     assert.equal(data.tags.length, 4);
     assert.equal(new Set(data.tags).size, 4);
-    for (const field of ['skill', 'drain', 'misread', 'task', 'translation', 'comment', 'shareQuote']) {
+    for (const field of ['skill', 'drain', 'misread', 'task', 'translation', 'comment', 'matchNote', 'clashNote', 'shareQuote']) {
       assert.ok(data[field] && data[field].length >= 8, `${code}.${field} 缺失`);
     }
 
@@ -179,7 +179,7 @@ test('两个隐藏结局字段完整、名字不与主类型冲突', () => {
     assert.equal(data.scenes.length, 3);
     assert.equal(data.symbols.length, 3);
     assert.equal(data.tags.length, 4);
-    for (const field of ['oneLiner', 'intro', 'skill', 'drain', 'misread', 'task', 'shareQuote']) {
+    for (const field of ['oneLiner', 'intro', 'skill', 'drain', 'misread', 'task', 'comment', 'matchNote', 'clashNote', 'shareQuote']) {
       assert.ok(data[field] && data[field].length >= 8, `${key}.${field} 缺失`);
     }
   }
@@ -189,4 +189,14 @@ test('结果文案不写死诊断与吉凶判断', () => {
   const blob = JSON.stringify({ results, hidden });
   assert.doesNotMatch(blob, /心理疾病|精神疾病|抑郁症|焦虑症|一定能治|包治/);
   assert.doesNotMatch(blob, /undefined|NaN|TODO|Lorem/i);
+});
+
+test('结果文案不使用“不是……而是……”式对偶和引号金句', () => {
+  const blob = JSON.stringify({ results, hidden });
+  assert.doesNotMatch(blob, /不是/);
+  assert.doesNotMatch(blob, /而是/);
+  assert.doesNotMatch(blob, /其实你|你以为|骨子里|天生|注定/);
+  for (const data of [...Object.values(results), ...Object.values(hidden)]) {
+    assert.doesNotMatch(data.comment, /^「|」$/);
+  }
 });

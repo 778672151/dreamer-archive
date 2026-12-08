@@ -107,7 +107,7 @@ test('注意力题与低回想矛盾时降低稳定度', () => {
   const r = score(answers);
   assert.equal(r.quality.attentionFail, true);
   assert.equal(r.quality.level, 'low');
-  assert.match(r.attentionJoke, /每个人都做梦/);
+  assert.match(r.attentionJoke, /每个人都会做梦/);
 });
 
 test('隐藏结局「清醒的旁观者」：旁观 + 高清醒 + 高回想', () => {
@@ -152,7 +152,7 @@ test('三轴都靠近中线时标记为不确定', () => {
 
 test('梦之门映射到对应的一句话', () => {
   assert.match(score(fill({ answers: { [doorId]: 'nested' } })).doorLine, /还有一扇门/);
-  assert.match(score(fill({ answers: { [doorId]: 'childhood' } })).doorLine, /收好的那段时间/);
+  assert.match(score(fill({ answers: { [doorId]: 'childhood' } })).doorLine, /小时候住过的地方/);
   assert.match(score(fill({ answers: { [doorId]: 'someone' } })).doorLine, /某个人/);
 });
 

@@ -8,7 +8,7 @@ export const attentionItem = {
     { value: 3, pos: 'C', text: '比较符合' },
     { value: 4, pos: 'D', text: '非常符合' }
   ],
-  joke: '每个人都做梦，只是记不记得的区别。'
+  joke: '每个人都会做梦，差别只在记不记得。'
 };
 
 export const doorItem = {
@@ -21,7 +21,7 @@ export const doorItem = {
     { value: 'nested', pos: 'D', text: '门后还有一扇门' }
   ],
   lines: {
-    childhood: '门后是那段你以为已经收好的那段时间。',
+    childhood: '门后是你小时候住过的地方，东西还摆在原来的位置。',
     unknown: '门后是还没发生的事。',
     someone: '门后站着某个人。',
     nested: '门后还有一扇门。'

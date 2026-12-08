@@ -217,7 +217,7 @@ export function drawShareCard(canvas, { data, result, hiddenPrimary = false }) {
   // 金句
   ctx.fillStyle = INK;
   ctx.font = `500 33px ${SERIF}`;
-  const shareLines = wrap(ctx, `「${data.shareQuote}」`, W - M * 2).slice(0, 2);
+  const shareLines = wrap(ctx, data.shareQuote, W - M * 2).slice(0, 2);
   shareLines.forEach((line, i) => {
     ctx.fillText(line, M, H - 262 + i * 48);
   });
